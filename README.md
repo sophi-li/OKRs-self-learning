@@ -413,6 +413,7 @@ General Guidance:
 System design:
 
 - [Grokking the system design interview](https://www.designgurus.io/course/grokking-the-system-design-interview)
+- [Grokking System Design: free open companion guide on GitHub](https://github.com/design-gurus/grokking-system-design)
 
 Data Structures and Algorithms Resources:
 
